@@ -3,8 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
     <link rel="stylesheet" href="home.css" />
     <link rel="stylesheet" href="project.css" />
     <link rel="stylesheet" href="skills.css" />
@@ -22,7 +28,7 @@
   <body>
     <header>
       <h1><a href="#home">Pagdato, Christian Win C.</a></h1>
-     <button id="btn" aria-label="Palitan ang theme"></button>
+      <button id="btn" aria-label="Palitan ang theme"></button>
       <button
         class="menu-toggle"
         aria-label="Toggle menu"
@@ -60,7 +66,9 @@
           </p>
           <h2 class="fronted">Frontend Web Developer</h2>
           <div class="resume">
-          <a href="Resume Web Development.pdf"><button class="btn">Resume</button></a>
+            <a href="Resume Web Development.pdf"
+              ><button class="btn">Resume</button></a
+            >
           </div>
         </div>
 
@@ -73,68 +81,78 @@
         <h1 class="featured">Featured Projects</h1>
 
         <div class="kahon">
-        <div class="box1">
-          <img src="quiz.png" class="picture">
-          <p>Fronted 2026</p>
-          <h2>Student Quiz System</h2>
-          <p>
-            A responsive online quiz app for students with instant scoring and a
-            clean, user-friendly interface.
-          </p>
-          <p>Stack: HTML, CSS, Javascript</p>
-          <details class="case-study">
-            <summary>Case Study</summary>
-            <div class="case-content">
-              <h2>Overview</h2>
-              <p>
-                 Student Quiz Online is a web-based quiz app built with
-                HTML, CSS, and JavaScript. Students pick a category, answer
-                timed questions, and see their score at the end, with a personal
-                high score saved for each category.
-              </p>
-              <h2>The Problem</h2>
-              <p>
-                 Many study tools are either boring or too
-                complicated. I wanted to build a quiz that is simple to use,
-                feels engaging, and gives students a reason to try again and
-                beat their own record.
-              </p>
-              <h2>The Solution</h2>
-              <p>
-                I built a quiz with a cinematic design: letterbox
-                bars, an amber and teal color palette, and serif question
-                titles. Students choose from four categories (Pilipinas, Agham,
-                Math, and General) or play all of them together. The question
-                bank has 55 questions, and the order is shuffled every game so
-                no two rounds feel the same.
-              </p>
-            </div>
-          </details>
-          <div class="button">
-          <button class="live"><a href="https://student-quiz-system.vercel.app/">Live Demo</a></button>
-          <button class="open-modal" data-modal="quiz-source">Source Code</button>
+          <div class="box1">
+            <img src="quiz.png" class="picture" />
+            <p>Fronted 2026</p>
+            <h2>Student Quiz System</h2>
+            <p>
+              A responsive online quiz app for students with instant scoring and
+              a clean, user-friendly interface.
+            </p>
+            <p>Stack: HTML, CSS, Javascript</p>
+            <details class="case-study">
+              <summary>Case Study</summary>
+              <div class="case-content">
+                <h2>Overview</h2>
+                <p>
+                  Student Quiz Online is a web-based quiz app built with HTML,
+                  CSS, and JavaScript. Students pick a category, answer timed
+                  questions, and see their score at the end, with a personal
+                  high score saved for each category.
+                </p>
+                <h2>The Problem</h2>
+                <p>
+                  Many study tools are either boring or too complicated. I
+                  wanted to build a quiz that is simple to use, feels engaging,
+                  and gives students a reason to try again and beat their own
+                  record.
+                </p>
+                <h2>The Solution</h2>
+                <p>
+                  I built a quiz with a cinematic design: letterbox bars, an
+                  amber and teal color palette, and serif question titles.
+                  Students choose from four categories (Pilipinas, Agham, Math,
+                  and General) or play all of them together. The question bank
+                  has 55 questions, and the order is shuffled every game so no
+                  two rounds feel the same.
+                </p>
+              </div>
+            </details>
+            <div class="button">
+              <button class="live">
+                <a href="https://student-quiz-system.vercel.app/">Live Demo</a>
+              </button>
+              <button class="open-modal" data-modal="quiz-source">
+                Source Code
+              </button>
 
-<dialog id="quiz-source" class="modal">
-  <div class="modal-header">
-    <h2>Student Quiz Online: Source Code</h2>
-    <form method="dialog">
-      <button class="modal-close">Close</button>
-    </form>
-  </div>
+              <dialog id="quiz-source" class="modal">
+                <div class="modal-header">
+                  <h2>Student Quiz Online: Source Code</h2>
+                  <form method="dialog">
+                    <button class="modal-close">Close</button>
+                  </form>
+                </div>
 
-  <h3>README</h3>
+                <h3>README</h3>
 
-  <h4>What it does</h4>
-  <p>A quiz app where students pick a category, answer timed questions, and see their score.</p>
+                <h4>What it does</h4>
+                <p>
+                  A quiz app where students pick a category, answer timed
+                  questions, and see their score.
+                </p>
 
-  <h4>How to run it</h4>
-  <p>Press Live Demo on this page.</p>
+                <h4>How to run it</h4>
+                <p>Press Live Demo on this page.</p>
 
-  <h4>How it is structured</h4>
-  <p>One question bank, one shuffle function, and a timer that resets on every question.</p>
+                <h4>How it is structured</h4>
+                <p>
+                  One question bank, one shuffle function, and a timer that
+                  resets on every question.
+                </p>
 
-  <h4>Actual code of this demo</h4>
-  <pre><code>const allquestions = [
+                <h4>Actual code of this demo</h4>
+                <pre><code>const allquestions = [
   {
     question: "Ano ang pambansang wika ng Pilipinas?",
     options: ["Filipino", "Cebuano", "Ingles", "Ilokano"],
@@ -722,116 +740,146 @@ correctbutton.classList.add("correct");
   submit.disabled = true;
 
 })</code></pre>
-</dialog>
+              </dialog>
+            </div>
           </div>
+
+          <!--dito mag dadagdag-->
         </div>
-
-        <!--dito mag dadagdag-->
-
-        </div>
-
-
       </div>
     </div>
 
     <div id="skills">
       <div class="container">
-          <h1 class="skills">Skills</h1>
+        <h1 class="skills">Skills</h1>
 
-          <div class="kahon">
-        <div class="kahon1">
-          <i class="devicon-html5-plain colored" style="font-size:64px"></i>
+        <div class="kahon">
+          <div class="kahon1">
+            <i class="devicon-html5-plain colored" style="font-size: 64px"></i>
 
-          <h1 class="html">HTML</h1>
-          <ul>
-            <li>Semantic structure</li>
-            <li>dialog for the modal</li>
-            <li>details for the Case Study</li>
-            <li>Accessible menu (aria-expanded, aria-label)</li>
-          </ul>
-        </div>
-         <div class="kahon2">
-          <i class="devicon-css3-plain colored" style="font-size:64px"></i>
-
-          <h1 class="css">CSS</h1>
-           <ul>
-            <li>Flexbox and Grid</li>
-            <li>Responsive design (media queries and clamp())</li>
-            <li>Animations (typing effect, hover effects)</li>
-            <li>Custom properties</li>
-          </ul>
-
-        </div>
-         <div class="kahon3">
-          <i class="devicon-javascript-plain colored" style="font-size:64px"></i>
-
-          <h1 class="javascript">Javascript</h1>
+            <h1 class="html">HTML</h1>
             <ul>
-            <li>DOM manipulation</li>
-            <li>Event handling</li>
-            <li>Timer using setInterval</li>
-            <li>localStorage for the high score</li>
-            <li>Array methods and shuffle algorithm</li>
+              <li>Semantic structure</li>
+              <li>dialog for the modal</li>
+              <li>details for the Case Study</li>
+              <li>Accessible menu (aria-expanded, aria-label)</li>
+            </ul>
+          </div>
+          <div class="kahon2">
+            <i class="devicon-css3-plain colored" style="font-size: 64px"></i>
+
+            <h1 class="css">CSS</h1>
+            <ul>
+              <li>Flexbox and Grid</li>
+              <li>Responsive design (media queries and clamp())</li>
+              <li>Animations (typing effect, hover effects)</li>
+              <li>Custom properties</li>
+            </ul>
+          </div>
+          <div class="kahon3">
+            <i
+              class="devicon-javascript-plain colored"
+              style="font-size: 64px"
+            ></i>
+
+            <h1 class="javascript">Javascript</h1>
+            <ul>
+              <li>DOM manipulation</li>
+              <li>Event handling</li>
+              <li>Timer using setInterval</li>
+              <li>localStorage for the high score</li>
+              <li>Array methods and shuffle algorithm</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="kahon4">
+          <i class="devicon-react-original colored" style="font-size: 64px"></i>
+
+          <h1 class="react">React</h1>
+          <ul>
+            <li>useState for tasks and input state</li>
+            <li>Controlled input (value + onChange)</li>
+            <li>Reusable components with props</li>
+            <li>Lifting state up (toggle and delete)</li>
+            <li>List rendering with .map() and .filter()</li>
+            <li>Conditional rendering (empty state, active filter)</li>
+            <li>localStorage with useEffect</li>
           </ul>
         </div>
-        </div><!--dito nag tatapos-->
-
+        <!--dito nag tatapos-->
       </div>
-
     </div>
 
-     <div id="about">
-
+    <div id="about">
       <div class="container-about">
         <h1 class="about">About</h1>
-        <p>Beginner developer, serious about the craft. I build clean, responsive
-  websites with HTML, CSS, and JavaScript, and I'm learning something new with
-  every project. Looking for an internship or junior role where I can grow and
-  ship real work.</p>
+        <p>
+          Beginner developer, serious about the craft. I build clean, responsive
+          websites with HTML, CSS, and JavaScript, and I'm learning something
+          new with every project. Looking for an internship or junior role where
+          I can grow and ship real work.
+        </p>
       </div>
     </div>
 
     <div id="contact">
-      
       <div class="container-contact">
         <h1 class="contact">Contact</h1>
 
         <div class="icons">
-        <div class="icon">
-      <a href="christianpagdato029@gmail.com" aria-label="Email">
-  <i class="bi bi-envelope" aria-hidden="true"></i>
-  <p>Email</p>
-</a>
-</div>
-<div class="icon">
-         <a href="https://www.facebook.com/christian.pagdato.789" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-      <i class="devicon-facebook-plain" aria-hidden="true"></i>
-      <p>Facebook</p>
-    </a>
-    </div>
-    <div class="icon">
-         <a href="https://github.com/christianpagdato029-bit" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-      <i class="devicon-github-original" aria-hidden="true"></i>
-      <p>Github</p>
-    </a>
-    </div>
-    <div class="icon">
-      <a href="https://www.google.com/maps/search/?api=1&query=Dagupan%2C+Pangasinan" target="_blank" rel="noopener noreferrer" aria-label="Location">
-  <i class="bi bi-geo-alt" aria-hidden="true"></i>
-  <p>Matic matic sta.Barbara Pangasinan</p>
-</a>
-    </div>
-    </div>
+          <div class="icon">
+            <a href="christianpagdato029@gmail.com" aria-label="Email">
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+              <p>Email</p>
+            </a>
+          </div>
+          <div class="icon">
+            <a
+              href="https://www.facebook.com/christian.pagdato.789"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <i class="devicon-facebook-plain" aria-hidden="true"></i>
+              <p>Facebook</p>
+            </a>
+          </div>
+          <div class="icon">
+            <a
+              href="https://github.com/christianpagdato029-bit"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <i class="devicon-github-original" aria-hidden="true"></i>
+              <p>Github</p>
+            </a>
+          </div>
+          <div class="icon">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Dagupan%2C+Pangasinan"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Location"
+            >
+              <i class="bi bi-geo-alt" aria-hidden="true"></i>
+              <p>Matic matic sta.Barbara Pangasinan</p>
+            </a>
+          </div>
+        </div>
       </div>
 
       <footer>
-  <p class="footer-name">© 2026 Christian Win Pagdato</p>
-  <p class="footer-note">Designed and built with HTML, CSS, and JavaScript.</p>
-  <p class="footer-status">Open to internships and junior frontend roles.</p>
-  <a href="#home" class="footer-top">Back to top</a>
-</footer>
-
-
+        <p class="footer-name">© 2026 Christian Win Pagdato</p>
+        <p class="footer-note">
+          Designed and built with HTML, CSS, and JavaScript.
+        </p>
+        <p class="footer-status">
+          Open to internships and junior frontend roles.
+        </p>
+        <a href="#home" class="footer-top">Back to top</a>
+      </footer>
     </div>
 
     <script src="portfolio.js"></script>

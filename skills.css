@@ -64,7 +64,8 @@ justify-content:center;}
 /* ---------- Skill cards: letterboxed na frame ---------- */
 .kahon1,
 .kahon2,
-.kahon3 {
+.kahon3,
+.kahon4 {
   margin: auto;
   width: min(310px, 90%);
   padding: 20px;
@@ -81,7 +82,8 @@ justify-content:center;}
 
 .kahon1:hover,
 .kahon2:hover,
-.kahon3:hover {
+.kahon3:hover,
+.kahon4:hover {
   border-inline-color: rgba(220, 38, 38, .55);   /* gilid lang, para hindi mamula ang letterbox */
   box-shadow:
     0 30px 80px -20px #000,
@@ -92,7 +94,8 @@ justify-content:center;}
 /* vignette + light leak */
 .kahon1::before,
 .kahon2::before,
-.kahon3::before {
+.kahon3::before,
+.kahon4::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -106,14 +109,16 @@ justify-content:center;}
 /* mga icon: mahinang pulang ilaw */
 .kahon1 i,
 .kahon2 i,
-.kahon3 i {
+.kahon3 i,
+.kahon4 i {
   filter: drop-shadow(0 0 10px rgba(220, 38, 38, .5));
 }
 
 /* ---------- Mga pamagat ng card ---------- */
 .html,
 .css,
-.javascript {
+.javascript,
+.react {
   text-align: center;
   font-size: clamp(1.5rem, 4vw, 30px);
   font-family: 'Space Grotesk', sans-serif;
@@ -124,14 +129,16 @@ justify-content:center;}
 /* ---------- Mga listahan ---------- */
 .kahon1 li,
 .kahon2 li,
-.kahon3 li {
+.kahon3 li,
+.kahon4 li {
   font-size: clamp(14px, 3vw, 20px);
   margin: 20px;
 }
 
 .kahon1 li::marker,
 .kahon2 li::marker,
-.kahon3 li::marker {
+.kahon3 li::marker,
+.kahon4 li::marker {
   color: #dc2626;
 }
 
@@ -148,13 +155,15 @@ body.liwanag .skills::after {
 /* letterbox bars: madilim para kita sa puti (kapareho ng About) */
 body.liwanag #skills .kahon1,
 body.liwanag #skills .kahon2,
-body.liwanag #skills .kahon3 {
+body.liwanag #skills .kahon3,
+body.liwanag #skills .kahon4 {
   border-block: clamp(8px, 1.6vw, 14px) solid #14141c;
 }
 
 body.liwanag #skills .kahon1::before,
 body.liwanag #skills .kahon2::before,
-body.liwanag #skills .kahon3::before {
+body.liwanag #skills .kahon3::before,
+body.liwanag #skills .kahon4::before {
   background:
     radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, .06)),
     linear-gradient(110deg, rgba(220, 38, 38, .07), transparent 45%, rgba(124, 58, 237, .08));
@@ -162,7 +171,8 @@ body.liwanag #skills .kahon3::before {
 
 body.liwanag #skills .kahon1:hover,
 body.liwanag #skills .kahon2:hover,
-body.liwanag #skills .kahon3:hover {
+body.liwanag #skills .kahon3:hover,
+body.liwanag #skills .kahon4:hover {
   border-inline-color: rgba(220, 38, 38, .5);
   box-shadow:
     0 30px 60px -20px rgba(20, 20, 40, .35),
