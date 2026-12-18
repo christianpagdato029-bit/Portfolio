@@ -743,8 +743,157 @@ correctbutton.classList.add("correct");
               </dialog>
             </div>
           </div>
-
           <!--dito mag dadagdag-->
+          <div class="box1">
+            <img src="Brew.png" class="picture" />
+            <p>Fronted 2026</p>
+            <h2>Brew & Bites Cafe</h2>
+            <p>
+              A modern café landing page featuring the menu, ambiance, and
+              contact details in a clean, mobile-friendly design.
+            </p>
+            <p>Stack: HTML, CSS, Javascript, React, Supabase</p>
+            <details class="case-study">
+              <summary>Case Study</summary>
+              <div class="case-content">
+                <h2>Overview</h2>
+                <p>
+                  Brew & Bites Cafe is a responsive café website built with
+                  HTML, CSS, JavaScript, and React, with Supabase handling the
+                  backend and database. Visitors can browse the menu, explore
+                  the café's ambiance, and find contact details, all in a warm,
+                  modern layout that works on any device.
+                </p>
+                <h2>The Problem</h2>
+                <p>
+                  Many small cafés rely only on social media pages to share
+                  their menu, which makes information hard to find and often
+                  outdated. Customers have to scroll through posts or message
+                  the owner just to see what is available. I wanted to build a
+                  simple website where people can see the full menu, get a feel
+                  for the café, and find contact details in one place.
+                </p>
+                <h2>The Solution</h2>
+                <p>
+                  I built a café website with a warm, cozy design that matches
+                  the feel of the place, using earthy brown tones, large food
+                  and ambiance photos, and clean typography. Visitors can browse
+                  the menu, see what the café offers, and find contact details
+                  from one page. The layout is fully responsive, so it looks
+                  good on phones, tablets, and desktops.
+                </p>
+              </div>
+            </details>
+            <div class="button">
+              <button class="live">
+                <a href="https://brew-and-bites-three.vercel.app/">Live Demo</a>
+              </button>
+              <button class="open-modal" data-modal="brew-source">
+                Source Code
+              </button>
+
+              <dialog id="brew-source" class="modal">
+                <div class="modal-header">
+                  <h2>Brew & Bites: Source Code</h2>
+                  <form method="dialog">
+                    <button class="modal-close">Close</button>
+                  </form>
+                </div>
+
+                <h3>README</h3>
+
+                <h4>What it does</h4>
+                <p>
+                  A café website where visitors can browse the menu, view the
+                  café's ambiance, and find contact details.
+                </p>
+
+                <h4>How to run it</h4>
+                <p>Press Live Demo on this page.</p>
+
+                <h4>How it is structured</h4>
+                <p>
+                  A React front end with reusable components for each section
+                  (menu, about, and contact), and a Supabase database that
+                  stores the menu data.
+                </p>
+
+                <h4>Actual code of this demo</h4>
+                <pre><code>function App() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = () => setMenuOpen(false);
+
+  const [category, setcategory] = useState("All");
+
+  const filteredItems =
+    category === "All"
+      ? menuItems
+      : menuItems.filter((item) => item.category === category);
+
+  const [cart, setcart] = useState(() => {
+    const saved = localStorage.getItem("cart");
+    return saved ? JSON.parse(saved) : [];
+  });
+
+  useEffect(() => {
+  localStorage.setItem("cart", JSON.stringify(cart));
+  }, [cart]);
+
+  function Addtocart(item) {
+    const existing = cart.find((cartItem) => cartItem.id === item.id);
+
+    if (existing) {
+      setcart(
+        cart.map((cartitem) =>
+          cartitem.id === item.id
+            ? { ...cartitem, quantity: cartitem.quantity + 1 }
+            : cartitem,
+        ),
+      );
+    } else {
+      setcart([...cart, { ...item, quantity: 1 }]);
+    }
+  }
+
+  const cartcount = cart.reduce((sum, cartitem) => sum + cartitem.quantity, 0);
+  const total = cart.reduce(
+    (sum, cartitem) => sum + cartitem.price * cartitem.quantity,
+    0,
+  );
+
+  function Handleorder() {
+   setshowcart(true);
+  }
+
+  const [showcart, setshowcart] = useState(false);
+
+ function decreaseQty(id) {
+  setcart(
+    cart.map((item) =>
+        item.id === id ? { ...item, quantity: item.quantity - 1 } : item
+      ).filter((item) => item.quantity > 0)
+  );
+}
+
+function Remove(id) {
+
+  setcart(cart.filter(item => item.id !== id))
+}
+
+function clearCart() {
+  setcart([]);
+}
+
+const [checkout, setcheckout] = useState(false);
+
+function checkoutsystem() {
+  setcheckout(true);
+}
+</code></pre>
+              </dialog>
+            </div>
+          </div>
+          <!--Mag-dagdag dito-->
         </div>
       </div>
     </div>
